@@ -36,9 +36,9 @@
 ## 上下文菜单
 1. 状态节点上下文菜单
 1.1 无entry/exit action时菜单展示
-1.1 有entry/exit action时菜单展示
-1.1 选择entry/exit action
-1.1 打开entry/exit action
+1. 1. 有entry/exit action时菜单展示
+1. 1. 选择entry/exit action
+1. 1. 打开entry/exit action
 1. 状态节点上下文菜单
 1.1 无Transit action/guard是菜单展示
 1.1 有Transit action/guard是菜单展示
