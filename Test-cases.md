@@ -34,18 +34,17 @@
 1. 测试直线，横向和纵向等各型链接无法重定向起点到结束状态上
 
 ## 上下文菜单
-1. 状态节点上下文菜单
-1.1 无entry/exit action时菜单展示
-1. 1. 有entry/exit action时菜单展示
-1. 1. 选择entry/exit action
-1. 1. 打开entry/exit action
-1. 状态节点上下文菜单
-1.1 无Transit action/guard是菜单展示
-1.1 有Transit action/guard是菜单展示
-1.1 选择Transit action/guard
-1.1 打开Transit action/guard
+## 状态节点上下文菜单
+1. 无entry/exit action时菜单展示
+1. 有entry/exit action时菜单展示
+1. 选择entry/exit action
+1. 打开entry/exit action
+## 链接上下文菜单
+1. 无Transit action/guard是菜单展示
+1. 有Transit action/guard是菜单展示
+1. 选择Transit action/guard
+1. 打开Transit action/guard
 
 ## 属性编辑
-1. 状态节点编辑
-1. 链接属性编辑
-1. 事件属性编辑
+1. 状态机，节点，事件，链接属性展示
+1. 状态机，节点，事件，链接属性编辑
