@@ -44,6 +44,10 @@
 1. 有Transit action/guard是菜单展示
 1. 选择Transit action/guard
 1. 打开Transit action/guard
+## 类选择窗口
+1. 选择窗口中点取消应该保留原始值
+1. 选择窗口中点确定应该替代原始值
+
 
 ## 属性编辑
 1. 状态机，节点，事件，链接属性展示
