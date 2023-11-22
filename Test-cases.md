@@ -39,11 +39,13 @@
 1. 有entry/exit action时菜单展示
 1. 选择entry/exit action
 1. 打开entry/exit action
+
 ## 链接上下文菜单
 1. 无Transit action/guard是菜单展示
 1. 有Transit action/guard是菜单展示
 1. 选择Transit action/guard
 1. 打开Transit action/guard
+
 ## 类选择窗口
 1. 选择窗口中点取消应该保留原始值
 1. 选择窗口中点确定应该替代原始值
